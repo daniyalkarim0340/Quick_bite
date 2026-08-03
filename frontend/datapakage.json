@@ -1,0 +1,47 @@
+{
+  "MaincardsData": [
+    {
+      "id": 0,
+      "image": "/src/assets/homeassets/maincards/Group_8.png",
+      "heading": "Restaurant",
+      "mainheading": "Chef Burgers London",
+      "discount": "-40%"
+    },
+    {
+      "id": 1,
+      "image": "/src/assets/homeassets/maincards/Group-82.png",
+      "heading": "Restaurant",
+      "mainheading": "Grand Ai Cafe London",
+      "discount": "-20%"
+    },
+    {
+      "id": 2,
+      "image": "/src/assets/homeassets/maincards/Group_8.png",
+      "heading": "Restaurant",
+      "mainheading": "FButterbrot Caf'e London",
+      "discount": "-17%"
+    }
+  ],
+  "BusinessCards": [
+    {
+      "id": 0,
+      "image":"business2.png",
+      "smallheading": "Signup as a business",
+      "mainheading": "Partner with us",
+      "buttons": [
+         {"text": "Get Rider", "route": "/getride"}
+      ],
+      "premium": "Earn more with lower fees"
+    },
+    {
+      "id": 1,
+      "image":"business1.png",
+      "smallheading": "Signup as a rider",
+      "mainheading": "Ride with us",
+      "buttons": [
+        {"text": "Partner", "route": "/partners"}
+      ],
+      "premium": "Avail exclusive perks"
+    }
+  ]
+}

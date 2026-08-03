@@ -1,0 +1,25 @@
+{
+  "offercards": [
+    {
+      "id": "1",
+      "image": "one.png",
+      "restaurant": "McDonald's East London",
+      "title": "First Order Discount",
+      "discount": "-20%"
+    },
+    {
+      "id": "2",
+      "image": "two.png",
+      "restaurant": "McDonald's East London",
+      "title": "Vegan Discount",
+      "discount": "-20%"
+    },
+    {
+      "id": "3",
+      "image": "three.png",
+      "restaurant": "McDonald's East London",
+      "title": "Free Ice Cream Offer",
+      "discount": "-100%"
+    }
+  ]
+}

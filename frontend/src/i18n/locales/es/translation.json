@@ -1,0 +1,789 @@
+{
+  "login": {
+    "loading": "Cargando inicio de sesión...",
+    "heroTitle": "Comida rápida, inicio de sesión más rápido",
+    "heroSubtitle": "Accede a tus direcciones guardadas, pedidos recientes y ofertas exclusivas.",
+    "welcomeBack": "Bienvenido de nuevo",
+    "subtitle": "Inicia sesión para continuar con tu pedido.",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "loggingIn": "Iniciando sesión...",
+    "loginBtn": "Iniciar sesión",
+    "continueGoogle": "Continuar con Google",
+    "noAccount": "¿No tienes una cuenta?",
+    "signUp": "Regístrate",
+    "networkError": "Error de red. Por favor, inténtalo de nuevo."
+  },
+  "nav": {
+    "home": "Inicio",
+    "browseMenu": "Ver Menú",
+    "specialOffer": "Oferta Especial",
+    "restaurant": "Restaurante",
+    "trackOrders": "Rastrear Pedidos",
+    "login": "Iniciar Sesión"
+  },
+  "topbar": {
+    "promo": "Obtén un 5% de descuento en tu primer pedido, Promo: ORDER5",
+    "changeLocation": "Cambiar ubicación",
+    "items": "Artículos",
+    "currency": "GBP",
+    "search": "Buscar"
+  },
+  "cart": {
+    "hero": {
+      "openUntil": "Abierto hasta {{time}}",
+      "description": "¡Sabores desi con una mezcla de estética italiana!",
+      "title": "Tandoori Pizza Londres",
+      "minOrder": "Pedido Mínimo: {{amount}} GBP",
+      "deliveryTime": "Entrega en {{range}} Minutos"
+    },
+    "sections": {
+      "coldDrinks": "Bebidas Frías",
+      "burgers": "Hamburguesas",
+      "productsSoon": "¡Los productos se agregarán pronto!",
+      "specialOffer": "Oferta Especial",
+      "firstOrderDiscount": "Descuento en Primer Pedido"
+    },
+    "search": {
+      "placeholder": "Buscar en el menú...",
+      "orderFrom": "Ordenar desde {{restaurant}}"
+    },
+    "labels": {
+      "sortByPricing": "Ordenar por precio",
+      "similarRestaurants": "Restaurantes Similares"
+    },
+    "buttons": {
+      "login": "Iniciar Sesión",
+      "signUp": "Regístrate"
+    },
+    "myBasket": {
+      "title": "Mi Cesta",
+      "closeBasket": "Cerrar cesta",
+      "empty": "Tu cesta está vacía.",
+      "increaseQty": "Aumentar cantidad",
+      "decreaseQty": "Disminuir cantidad",
+      "max": "Máx",
+      "discountApplied": "¡5% de descuento aplicado!",
+      "subTotal": "Subtotal:",
+      "deliveryFee": "Tarifa de Entrega:",
+      "deliveryAddress": "Dirección de Entrega",
+      "streetAddress": "Dirección",
+      "city": "Ciudad",
+      "phoneNumber": "Teléfono",
+      "streetPlaceholder": "Ingrese dirección",
+      "cityPlaceholder": "Ingrese ciudad",
+      "phonePlaceholder": "Ingrese teléfono",
+      "totalToPay": "Total a pagar",
+      "delivery": "Entrega",
+      "collection": "Recogida",
+      "startsAt1750": "Desde las 17:50",
+      "startsAt1650": "Desde las 16:50",
+      "placingOrder": "Procesando Pedido...",
+      "checkout": "¡Pagar!",
+      "missingProductId": "Un artículo de tu cesta falta ID. Por favor agrégalo de nuevo.",
+      "enterAddress": "Por favor ingrese dirección, ciudad y teléfono antes de pagar.",
+      "checkoutFailed": "Error al procesar el pago.",
+      "standard": "Estándar",
+      "orderNotCreated": "El pedido no se creó correctamente.",
+      "orderCreated": "Pedido creado.",
+      "trackingId": "ID de Rastreo",
+      "saved": "Guardado"
+    },
+    "menu": {
+      "title": "Menú",
+      "pizzas": "Pizzas",
+      "garlicBread": "Pan de Ajo",
+      "calzones": "Calzones",
+      "kebabs": "Kebabs",
+      "salads": "Ensaladas",
+      "coldDrinks": "Bebidas frías",
+      "happyMeal": "Happy Meal®",
+      "desserts": "Postres",
+      "hotDrinks": "Bebidas calientes",
+      "sauces": "Salsas",
+      "orbit": "Orbit®"
+    }
+  },
+  "footer": {
+    "exclusiveDeals": "Recibe ofertas exclusivas en tu bandeja de entrada",
+    "subscribe": "Suscribirse",
+    "legalPages": "Páginas Legales",
+    "importantLinks": "Enlaces Importantes",
+    "rights": "Order.uk Copyright 2024, Todos los derechos reservados.",
+    "errorEmail": "Por favor ingresa una dirección de correo electrónico.",
+    "successSubscribe": "Suscrito exitosamente.",
+    "errorSubscribe": "Suscripción fallida. Por favor intenta de nuevo.",
+    "companyInfo": "Empresa # 490039–445, Registrada con House of companies.",
+    "emailPlaceholder": "tu.email@gmail.com",
+    "spamPolicy": "No enviaremos spam, lee nuestra",
+    "emailPolicy": "política de correo",
+    "terms": "Términos y condiciones",
+    "privacy": "Privacidad",
+    "cookies": "Cookies",
+    "slavery": "Declaración de Esclavitud Moderna",
+    "getHelp": "Obtener ayuda",
+    "addRestaurant": "Agrega tu restaurante",
+    "signUpDeliver": "Regístrate para repartir",
+    "businessAccount": "Crear una cuenta de empresa",
+    "privacyPolicy": "Política de Privacidad",
+    "termsShort": "Términos",
+    "pricing": "Precios",
+    "doNotSell": "No vender ni compartir mi información personal"
+  },
+  "admin": {
+    "sidebar": {
+      "title": "FoodAdmin",
+      "admin": "Admin",
+      "superAdmin": "Super admin",
+      "dashboard": "Dashboard",
+      "orders": "Pedidos",
+      "products": "Productos",
+      "categories": "Categorías",
+      "users": "Usuarios",
+      "offers": "Ofertas",
+      "reviews": "Reseñas"
+    },
+    "dashboardPage": {
+      "title": "Panel de Control",
+      "welcome": "Bienvenido de nuevo, Admin",
+      "totalOrders": "Pedidos Totales",
+      "totalProducts": "Productos Totales",
+      "totalUsers": "Usuarios Totales",
+      "recentOrders": "Pedidos Recientes",
+      "topSelling": "Más Vendidos",
+      "lowStock": "Stock Bajo",
+      "viewAll": "Ver Todo →",
+      "loading": "Cargando...",
+      "noOrders": "Aún no hay pedidos",
+      "noSales": "Aún no hay datos de ventas",
+      "allStocked": "Todos los productos bien abastecidos",
+      "sold": "vendidos",
+      "out": "Agotado",
+      "left": "quedan"
+    },
+    "orders": {
+      "title": "Gestión de Pedidos",
+      "createOrder": "Crear Pedido",
+      "subtitle": "Rastrea, actualiza y gestiona todos los pedidos de clientes",
+      "total": "Total",
+      "pending": "Pendiente",
+      "preparing": "Preparando",
+      "onTheWay": "En Camino",
+      "delivered": "Entregado",
+      "cancelled": "Cancelado",
+      "searchPlaceholder": "Buscar por ID de pedido o nombre de cliente...",
+      "all": "Todos",
+      "orderId": "ID de Pedido",
+      "trackingId": "ID de Rastreo",
+      "customer": "Cliente",
+      "items": "Artículos",
+      "item": "artículo",
+      "totalAmount": "Total",
+      "payment": "Pago",
+      "status": "Estado",
+      "date": "Fecha",
+      "actions": "Acciones",
+      "deletedUser": "Usuario Eliminado",
+      "noOrdersFound": "No se encontraron pedidos",
+      "orderDetail": "Detalle del Pedido",
+      "track": "Rastrear",
+      "deliveryAddress": "Dirección de Entrega",
+      "method": "Método",
+      "paymentStatus": "Estado del Pago",
+      "paid": "Pagado",
+      "unpaid": "Sin Pagar",
+      "orderStatus": "Estado del Pedido",
+      "close": "Cerrar",
+      "size": "Tamaño",
+      "orderNotFound": "Pedido no encontrado",
+      "deleteOrder": "¿Eliminar Pedido?",
+      "deleteConfirm": "Esta acción es permanente. ¿Estás seguro de que quieres eliminar este pedido?",
+      "cancel": "Cancelar",
+      "confirm": "Confirmar",
+      "failedUpdate": "Error al actualizar estado",
+      "saveChanges": "Actualizar Cambios"
+    },
+    "products": {
+      "title": "Productos",
+      "searchPlaceholder": "Buscar productos...",
+      "addProduct": "Agregar Producto",
+      "editProduct": "Editar Producto",
+      "deleteProduct": "¿Eliminar Producto?",
+      "name": "Nombre",
+      "description": "Descripción",
+      "category": "Categoría",
+      "price": "Precio",
+      "stock": "Stock",
+      "image": "Imagen",
+      "variants": "Variantes",
+      "size": "Tamaño",
+      "save": "Actualizar Cambios",
+      "cancel": "Cancelar",
+      "create": "Crear",
+      "edit": "Editar",
+      "delete": "Eliminar",
+      "noProducts": "No se encontraron productos",
+      "deleteConfirm": "Esta acción es permanente. ¿Estás seguro de que quieres eliminar este producto?"
+    },
+    "categories": {
+      "title": "Categorías",
+      "searchPlaceholder": "Buscar categorías...",
+      "addCategory": "Nueva Categoría",
+      "editCategory": "Editar Categoría",
+      "deleteCategory": "¿Eliminar Categoría?",
+      "actions": "Acciones",
+      "delete": "Eliminar",
+      "name": "Nombre",
+      "description": "Descripción",
+      "optional": "(opcional)",
+      "saveChanges": "Actualizar Cambios",
+      "create": "Crear",
+      "cancel": "Cancelar",
+      "nameRequired": "El nombre de la categoría es requerido.",
+      "somethingWrong": "Algo salió mal.",
+      "noCategories": "No se encontraron categorías",
+      "deleteConfirm": "Esta acción es permanente. ¿Estás seguro de que quieres eliminar esta categoría?"
+    },
+    "users": {
+      "title": "Usuarios",
+      "subtitle": "Gestionar cuentas de usuario y permisos",
+      "searchPlaceholder": "Buscar usuarios...",
+      "total": "Total",
+      "active": "Activo",
+      "blocked": "Bloqueado",
+      "activeUsers": "Usuarios Activos",
+      "blockedUsers": "Usuarios Bloqueados",
+      "name": "Nombre",
+      "email": "Email",
+      "status": "Estado",
+      "actions": "Acciones",
+      "viewOrders": "Ver Pedidos",
+      "block": "Bloquear",
+      "unblock": "Desbloquear",
+      "orderHistory": "Historial de Pedidos",
+      "noOrders": "Aún no hay pedidos",
+      "deleteUser": "¿Eliminar Usuario?",
+      "delete": "Eliminar",
+      "deleteConfirm": "Esta acción es permanente. ¿Estás seguro de que quieres eliminar este usuario?",
+      "confirm": "Confirmar",
+      "cancel": "Cancelar"
+    },
+    "offers": {
+      "title": "Ofertas",
+      "subtitle": "Gestionar ofertas promocionales y descuentos",
+      "searchPlaceholder": "Buscar ofertas...",
+      "addOffer": "Agregar Oferta",
+      "editOffer": "Editar Oferta",
+      "updateOffer": "Actualizar Cambios",
+      "deleteOffer": "¿Eliminar Oferta?",
+      "name": "Nombre",
+      "description": "Descripción",
+      "discount": "Descuento",
+      "startDate": "Fecha de Inicio",
+      "endDate": "Fecha de Fin",
+      "active": "Activo",
+      "inactive": "Inactivo",
+      "save": "Guardar",
+      "cancel": "Cancelar",
+      "deleteConfirm": "Esta acción es permanente. ¿Estás seguro de que quieres eliminar esta oferta?",
+      "deactivateOffer": "¿Desactivar Oferta?",
+      "activateOffer": "¿Activar Oferta?",
+      "deactivateConfirm": "Esto hará que la oferta esté inactiva para los usuarios. ¿Estás seguro?",
+      "activateConfirm": "Esto hará que la oferta esté activa para los usuarios. ¿Estás seguro?",
+      "confirm": "Confirmar"
+    },
+    "reviews": {
+      "title": "Gestión de Reseñas",
+      "subtitle": "Gestionar y moderar reseñas de clientes",
+      "reviews": "Reseñas",
+      "noReviews": "Aún No Hay Reseñas",
+      "noReviewsDesc": "Las reseñas de clientes aparecerán aquí una vez enviadas.",
+      "noReviewsText": "Las reseñas de clientes aparecerán aquí una vez enviadas.",
+      "deleteReview": "¿Eliminar Reseña?",
+      "deleteConfirm": "Esta acción es permanente. ¿Estás seguro de que quieres eliminar esta reseña?",
+      "cancel": "Cancelar",
+      "delete": "Eliminar",
+      "failedDelete": "Error al eliminar",
+      "unknownLocation": "Ubicación Desconocida",
+      "guest": "Invitado"
+    },
+    "shared": {
+      "searchPlaceholder": "Buscar...",
+      "page": "Página",
+      "of": "de",
+      "previous": "Anterior",
+      "next": "Siguiente",
+      "loading": "Cargando...",
+      "noData": "No se encontraron datos",
+      "close": "Cerrar",
+      "cancel": "Cancelar",
+      "confirm": "Confirmar",
+      "save": "Guardar",
+      "delete": "Eliminar",
+      "edit": "Editar",
+      "status": {
+        "pending": "Pendiente",
+        "preparing": "Preparando",
+        "out_for_delivery": "En Camino para Entrega",
+        "delivered": "Entregado",
+        "cancelled": "Cancelado"
+      },
+      "payment": {
+        "cash_on_delivery": "Pago contra Entrega",
+        "card": "Tarjeta",
+        "online": "En Línea"
+      }
+    }
+  },
+  "home": {
+    "alert": {
+      "browseMenu": "¡Navegando al Menú!"
+    },
+    "hero": {
+      "subtitle": "Pide comida de restaurante, para llevar y comestibles.",
+      "title": "Deleita tus Sentidos,",
+      "titleSpan": "Rápido y Fresco",
+      "postcode": "Introduce un código postal para ver qué entregamos",
+      "postcodePlaceholder": "ej. 12345",
+      "successMessage": "¡Código postal verificado con éxito!",
+      "notAvailable": "Lo sentimos, no disponible ❌",
+      "notifications": {
+        "received": "¡Hemos recibido tu pedido!",
+        "awaiting": "Esperando la aceptación del restaurante",
+        "accepted": "Aceptado",
+        "delivered": "Tu pedido será entregado en breve",
+        "nearby": "Tu repartidor está cerca",
+        "ready": "¡Ya casi están allí, prepárate!",
+        "now": "ahora"
+      }
+    },
+    "sections": {
+      "popularRestaurants": "Restaurantes Populares",
+      "specialOffers": "Ofertas Especiales",
+      "howItWorks": "Cómo funciona",
+      "aboutUs": "¡Saber más sobre nosotros!"
+    },
+    "about": {
+      "title": "¡Saber más sobre nosotros!",
+      "tabs": {
+        "faq": "Preguntas Frecuentes",
+        "whoWeAre": "¿Quiénes somos?",
+        "partner": "Programa de Socios",
+        "help": "Ayuda y Soporte"
+      },
+      "queries": {
+        "howWorks": "¿Cómo funciona Order.UK?",
+        "payment": "¿Qué métodos de pago se aceptan?",
+        "track": "¿Puedo rastrear mi pedido en tiempo real?",
+        "discounts": "¿Hay descuentos o promociones especiales disponibles?",
+        "area": "¿Está Order.UK disponible en mi zona?"
+      },
+      "description": "Order.UK simplifica el proceso de pedido de comida. Navega a través de nuestro menú diverso, selecciona tus platos favoritos y procede al pago. ¡Tu deliciosa comida estará en camino a tu puerta en poco tiempo!",
+      "steps": {
+        "place": {
+          "title": "¡Haz un pedido!",
+          "para": "Haz tu pedido a través de nuestra web o aplicación móvil"
+        },
+        "track": {
+          "title": "Seguimiento del progreso",
+          "para": "Puedes rastrear el estado de tu pedido con el tiempo de entrega"
+        },
+        "get": {
+          "title": "¡Recibe tu pedido!",
+          "para": "¡Recibe tu pedido a una velocidad de vértigo!"
+        }
+      }
+    },
+    "deals": {
+      "title": "Hasta -40% 🎊",
+      "subtitle": "Ofertas exclusivas de Order.uk",
+      "mobileTitle": "Ofertas de Descuento 🎁",
+      "categories": {
+        "vegan": "Vegano",
+        "sushi": "Sushi",
+        "pizza": "Pizza y Comida Rápida",
+        "others": "Otros"
+      }
+    },
+    "category": {
+      "title": "Categorías Populares de Order.uk 🤩",
+      "restaurants": "Restaurantes"
+    },
+    "track": {
+      "riders": "Repartidores Registrados",
+      "delivered": "Pedidos Entregados",
+      "partnered": "Restaurantes Asociados",
+      "items": "Artículos de Comida"
+    },
+    "app": {
+      "ing": "Pedir",
+      "more": "es más",
+      "personalized": "Personalizado",
+      "instant": "e Instantáneo",
+      "download": "Descarga la aplicación Order.uk para pedidos más rápidos"
+    },
+    "business": {
+      "rider": {
+        "premium": "Gana más con menos comisiones",
+        "subtitle": "Regístrate como repartidor",
+        "title": "Viaja con nosotros",
+        "button": "Empezar"
+      },
+      "partner": {
+        "premium": "Disfruta de beneficios exclusivos",
+        "subtitle": "Regístrate como socio",
+        "title": "Asóciate con nosotros",
+        "button": "Empezar"
+      }
+    },
+    "riderRegistration": {
+      "hero": {
+        "badge": "Únete a Nuestro Equipo",
+        "title": "Gana con Tus Propios Términos",
+        "description": "Únete a miles de repartidores exitosos. Horarios flexibles, ganancias competitivas y soporte completo en cada entrega.",
+        "cta": "Solicitar como Repartidor",
+        "stats": {
+          "activeRiders": "Repartidores Activos",
+          "avgEarning": "Ganancia Promedio",
+          "instantPayout": "Pago Instantáneo",
+          "supportTeam": "Equipo de Soporte"
+        }
+      },
+      "vehicleSelector": {
+        "title": "Elige Tu Vehículo de Entrega",
+        "subtitle": "Elige el vehículo que mejor se adapte a ti",
+        "bicycle": {"name": "Bicicleta", "rate": "Rs. 3,000-4,000"},
+        "ebike": {"name": "Bicicleta Eléctrica", "rate": "Rs. 3,500-5,000"},
+        "scooter": {"name": "Scooter", "rate": "Rs. 4,000-6,000"},
+        "select": "SELECCIONAR",
+        "selected": "SELECCIONADO"
+      },
+      "form": {
+        "title": "Comienza tu Viaje de Entrega",
+        "subtitle": "Completa el formulario a continuación y nos comunicaremos contigo en 24 horas.",
+        "firstName": "Nombre",
+        "lastName": "Apellido",
+        "email": "Correo Electrónico",
+        "phone": "Número de Teléfono",
+        "address": "Dirección Residencial",
+        "experience": "Experiencia en Entregas",
+        "availability": "Disponibilidad",
+        "bio": "Cuéntanos sobre ti",
+        "selectExperience": "Selecciona nivel de experiencia",
+        "selectAvailability": "Selecciona disponibilidad",
+        "noExperience": "Sin experiencia",
+        "someExperience": "Algo de experiencia",
+        "experiencedDriver": "Conductor experimentado",
+        "professionalDriver": "Conductor profesional",
+        "weekendsOnly": "Solo fines de semana",
+        "eveningsOnly": "Solo tardes",
+        "partTime": "Tiempo parcial (20-30 hrs/semana)",
+        "fullTime": "Tiempo completo (40+ hrs/semana)",
+        "flexibleSchedule": "Horario flexible",
+        "terms": "Confirmo que tengo 18+, poseo una identificación válida y tengo derecho a trabajar en el Reino Unido. Acepto los",
+        "termsOfService": "Términos de Servicio",
+        "and": "y",
+        "privacyPolicy": "Política de Privacidad",
+        "submit": "Enviar Solicitud de Repartidor",
+        "submitting": "Enviando...",
+        "placeholder": {
+          "firstName": "Juan",
+          "lastName": "García",
+          "email": "juan@ejemplo.com",
+          "phone": "+44 20 1234 5678",
+          "address": "123 Calle, Londres",
+          "bio": "¿Por qué quieres unirte a nuestro equipo de entrega?"
+        },
+        "validation": {
+          "firstNameRequired": "El nombre es requerido",
+          "lastNameRequired": "El apellido es requerido",
+          "invalidEmail": "Dirección de correo electrónico inválida",
+          "phoneRequired": "Se requiere un número de teléfono válido",
+          "addressRequired": "Se requiere dirección completa",
+          "vehicleRequired": "Por favor selecciona un vehículo",
+          "experienceRequired": "Por favor selecciona nivel de experiencia",
+          "availabilityRequired": "Por favor selecciona disponibilidad",
+          "termsRequired": "Debes aceptar los términos"
+        }
+      },
+      "benefits": {
+        "title": "¿Por Qué Unirte a Nuestra Red de Repartidores?",
+        "subtitle": "Todo lo que necesitas para tener éxito",
+        "flexibleSchedule": "Horario Flexible",
+        "flexibleScheduleDesc": "Trabaja cuando quieras. Elige tus propias horas y sé tu propio jefe.",
+        "competitivePay": "Paga Competitiva",
+        "competitivePayDesc": "Gana hasta Rs. 5,000/hora más propinas. Conserva el 100% de tus propinas.",
+        "support24_7": "Soporte 24/7",
+        "support24_7Desc": "Nuestro equipo dedicado siempre está aquí para ayudarte con cualquier problema.",
+        "instantPayouts": "Pagos Instantáneos",
+        "instantPayoutsDesc": "Recibe pagos al instante al final de cada turno.",
+        "community": "Comunidad",
+        "communityDesc": "Únete a miles de repartidores en nuestra red en crecimiento.",
+        "noVehicleCost": "Sin Costo de Vehículo",
+        "noVehicleCostDesc": "Usa tu propia bicicleta, bicicleta eléctrica o scooter. Cubrimos el seguro."
+      },
+      "modal": {
+        "success": {
+          "title": "¡Solicitud Enviada!",
+          "message": "Tu perfil ahora está en nuestro sistema. Nuestro gerente de flota revisará tus detalles y se comunicará contigo dentro de 24 horas."
+        },
+        "error": {
+          "title": "Error del Sistema",
+          "message": "No pudimos procesar tu solicitud en este momento. Por favor, verifica tu conexión e intenta de nuevo."
+        },
+        "close": "Cerrar Ventana"
+      }
+    },
+    "partnerRegistration": {
+      "hero": {
+        "badge": "Asóciate con Nosotros",
+        "title": "Haz Crecer tu Negocio con Nuestra Plataforma",
+        "description": "Únete a miles de socios exitosos. Alcanza más clientes, aumenta tus ingresos y simplifica tus operaciones con nuestras herramientas de élite.",
+        "cta": "Convertirse en Socio",
+        "stats": {
+          "partners": "Socios",
+          "monthlyOrders": "Órdenes Mensuales",
+          "satisfaction": "Satisfacción",
+          "globalSupport": "Soporte Global"
+        }
+      },
+      "form": {
+        "title": "Comienza tu Viaje",
+        "subtitle": "Completa los detalles a continuación y nos comunicaremos contigo en 24 horas.",
+        "businessName": "Nombre del Negocio",
+        "contactName": "Nombre de Contacto",
+        "email": "Correo Electrónico",
+        "phone": "Número de Teléfono",
+        "message": "Sobre Tu Negocio",
+        "submit": "Enviar Solicitud de Asociación",
+        "submitting": "Conectando...",
+        "placeholder": {
+          "businessName": "ej. Neon Pizza",
+          "contactName": "ej. Juan",
+          "email": "hola@neon.tienda",
+          "phone": "+44 20 7946 0958",
+          "message": "Cuéntanos un poco sobre lo que haces..."
+        },
+        "validation": {
+          "businessNameRequired": "Se requiere el nombre del negocio",
+          "contactNameRequired": "Se requiere nombre de contacto",
+          "invalidEmail": "Dirección de correo electrónico inválida",
+          "phoneRequired": "Se requiere un número de teléfono válido",
+          "messageRequired": "Por favor cuéntanos sobre tu negocio"
+        }
+      },
+      "testimonials": {
+        "name1": "Sarah Chen",
+        "business1": "Golden Dragon",
+        "quote1": "Los ingresos mensuales aumentaron un 45% en 3 meses.",
+        "name2": "Mike Ross",
+        "business2": "The Bakehouse",
+        "quote2": "La integración de entrega es notablemente perfecta.",
+        "name3": "Emma Smith",
+        "business3": "Green Grocer",
+        "quote3": "El análisis del panel cambió cómo manejamos el inventario."
+      },
+      "modal": {
+        "success": {
+          "title": "¡Solicitud Enviada!",
+          "message": "Gracias por unirte a nuestro equipo. Nuestro equipo revisará tus detalles y se comunicará contigo dentro de 24 horas."
+        },
+        "error": {
+          "title": "Error del Sistema",
+          "message": "No pudimos procesar tu solicitud en este momento. Por favor, verifica tu conexión e intenta de nuevo."
+        },
+        "close": "Cerrar Ventana"
+      }
+    },
+    "restaurant": {
+      "searchPlaceholder": "Buscar en el menú...",
+      "defaultTitle": "Todas las ofertas de McDonald's East London",
+      "similarTitle": "Restaurantes Similares",
+      "noResults": "Ningún artículo coincide con tu búsqueda.",
+      "notAvailable": "No disponible en este momento",
+      "deals": "Ofertas",
+      "categories": {
+        "offers": "Ofertas",
+        "burgers": "Hamburguesas",
+        "fries": "Patatas",
+        "coldDrinks": "Refrescos",
+        "pizza": "Pizza",
+        "sushi": "Sushi",
+        "snacks": "Aperitivos",
+        "salad": "Ensalada",
+        "happyMeal": "Happy Meal®",
+        "desserts": "Postres",
+        "hotDrinks": "Bebidas Calientes",
+        "sauces": "Salsas",
+        "orbit": "Orbit®"
+      },
+      "contact": {
+        "title": "Información de Contacto",
+        "address": "Dirección",
+        "phone": "Teléfono",
+        "email": "Correo electrónico"
+      },
+      "hero": {
+        "reviews": "reseñas",
+        "openUntil": "Abierto hasta las {{time}}",
+        "tagline": "¡Me encanta!",
+        "minOrder": "Pedido mínimo: {{amount}} GBP",
+        "deliveryTime": "Entrega en {{time}} minutos"
+      }
+    },
+    "contact": {
+      "deliveryInfo": "Información de entrega",
+      "contactInfo": "Información de contacto",
+      "operationalTimes": "Horarios de funcionamiento",
+      "estimatedTime": "Tiempo estimado de entrega: {{time}}",
+      "phoneNumber": "Número de teléfono",
+      "website": "Sitio web",
+      "disclaimer": "Si tiene una alergia o intolerancia alimentaria (o alguien para quien está pidiendo la tiene), comuníquese con el restaurante para obtener más información."
+    },
+    "days": {
+      "monday": "Lunes",
+      "tuesday": "Martes",
+      "wednesday": "Miércoles",
+      "thursday": "Jueves",
+      "friday": "Viernes",
+      "saturday": "Sábado",
+      "sunday": "Domingo"
+    },
+    "browse": {
+      "searchPlaceholder": "Buscar platos...",
+      "all": "Todo",
+      "next": "Siguiente",
+      "prev": "Anterior",
+      "resultsFor": "Resultados para \"{{term}}\"",
+      "showing": "Mostrando \"{{category}}\"",
+      "allItems": "Todos los artículos",
+      "found": "{{count}} encontrados",
+      "noItemsFound": "No se encontraron artículos",
+      "tryDifferent": "Pruebe con una categoría o término de búsqueda diferente",
+      "failedToLoad": "Error al cargar los productos."
+    },
+    "detail": {
+      "title": "Detalle del producto",
+      "selectSize": "Seleccionar tamaño",
+      "backToRestaurant": "Volver al restaurante",
+      "addToCart": "Añadir al carrito",
+      "noProductFound": "No se encontró ningún producto.",
+      "failedToLoad": "Error al cargar el producto.",
+      "addedToCart": "Artículo añadido al carrito con éxito."
+    }
+  },
+  "profile": {
+    "sidebar": {
+      "title": "Configuración",
+      "subtitle": "Gestiona tu cuenta",
+      "myProfile": "Mi Perfil",
+      "changePassword": "Cambiar Contraseña",
+      "orderHistory": "Historial de Pedidos",
+      "preferences": "Preferencias"
+    },
+    "profilePanel": {
+      "title": "Mi Perfil",
+      "subtitle": "Ver y actualizar tu información personal",
+      "accountInfo": "Información de la Cuenta",
+      "fullName": "Nombre Completo",
+      "email": "Correo Electrónico",
+      "admin": "Admin",
+      "savePhoto": "Guardar foto",
+      "cancel": "Cancelar",
+      "uploading": "Subiendo…",
+      "dashboard": "Panel de Control",
+      "logout": "Cerrar Sesión",
+      "loggingOut": "Cerrando sesión…",
+      "changePhoto": "Cambiar foto"
+    },
+    "passwordPanel": {
+      "title": "Cambiar Contraseña",
+      "subtitle": "Mantén tu cuenta segura con una contraseña fuerte y única",
+      "securitySettings": "Configuración de Seguridad",
+      "updatePassword": "Actualizar tu contraseña de inicio de sesión",
+      "currentPassword": "Contraseña Actual",
+      "newPassword": "Nueva Contraseña",
+      "placeholderCurrent": "Ingresa tu contraseña actual",
+      "placeholderNew": "Mín. 8 caracteres",
+      "weak": "Débil",
+      "fair": "Regular",
+      "good": "Buena",
+      "strong": "Fuerte",
+      "passwordLabel": "contraseña",
+      "tipsTitle": "Consejos para una contraseña segura",
+      "tip1": "Usa al menos 8 caracteres",
+      "tip2": "Mezcla letras mayúsculas y minúsculas",
+      "tip3": "Incluye números y caracteres especiales",
+      "tip4": "Evita usar información personal",
+      "updating": "Actualizando contraseña…",
+      "updateBtn": "Actualizar Contraseña",
+      "errorBothRequired": "Ambos campos de contraseña son obligatorios.",
+      "errorMinLength": "La nueva contraseña debe tener al menos 8 caracteres.",
+      "errorSamePassword": "La nueva contraseña debe ser diferente a la actual.",
+      "successMessage": "¡Contraseña actualizada con éxito!"
+    },
+    "orderHistory": {
+      "title": "Historial de Pedidos",
+      "subtitle": "Ver tus IDs de seguimiento aquí",
+      "loading": "Cargando tus pedidos…",
+      "errorLoad": "No se pudieron cargar los pedidos",
+      "noOrders": "Aún no hay pedidos",
+      "emptyMessage": "Tu historial de pedidos está vacío. Una vez que hagas un pedido, aparecerá aquí para un seguimiento fácil.",
+      "browseMenu": "Ver Menú",
+      "openTrack": "Abrir Página de Seguimiento",
+      "orderDate": "Fecha del pedido",
+      "trackingId": "ID de Seguimiento",
+      "failedToLoad": "Error al cargar tus pedidos."
+    },
+    "currency": {
+      "title": "Moneda de Visualización",
+      "subtitle": "Los precios se mostrarán en tu moneda seleccionada",
+      "success": "✓ Moneda actualizada con éxito",
+      "error": "Error al actualizar la moneda",
+      "footerNote": "Los precios en toda la aplicación se actualizarán instantáneamente cuando cambies de moneda."
+    }
+  },
+  "payment": {
+    "loading": "Cargando Pago...",
+    "stripeNotConfigured": "Stripe no está configurado. Falta VITE_STRIPE_PUBLISHABLE_KEY.",
+    "setupFailed": "Error en la configuración del pago. Falta el secreto de cliente de Stripe.",
+    "orderDetailsFailed": "El pago está listo, pero no se pudieron cargar los detalles del pedido.",
+    "loadFailed": "No se pudo cargar el pago.",
+    "details": "Detalles del Pago",
+    "securedByStripe": "Seguro por Stripe",
+    "poweredBy": "Desarrollado por",
+    "serviceLoading": "El servicio de pago aún se está cargando. Espere y vuelva a intentarlo.",
+    "cardInputsLoading": "Las entradas de tarjeta aún se están cargando. Espere un momento.",
+    "enterNameEmail": "Por favor ingrese el nombre del titular y el correo electrónico.",
+    "validEmail": "Por favor ingrese una dirección de correo válida.",
+    "cardNotReady": "Los detalles de la tarjeta no están listos. Inténtelo de nuevo.",
+    "sessionMismatch": "Se detectó una discrepancia en la sesión de pago. Reinicie frontend y backend, actualice el checkout e intente pagar de nuevo.",
+    "failed": "El pago falló. Verifique los detalles de su tarjeta e intente de nuevo.",
+    "success": "¡Pago exitoso! Actualizando pedido...",
+    "processing": "El pago se está procesando. Actualizaremos su pedido pronto.",
+    "processingBtn": "Procesando...",
+    "useAnotherCard": "El pago falló. Use otra tarjeta e intente de nuevo.",
+    "couldNotComplete": "El pago no se pudo completar en este momento. Inténtelo de nuevo.",
+    "requestFailed": "La solicitud de pago falló. Inténtelo de nuevo.",
+    "cardholderName": "Nombre del Titular",
+    "namePlaceholder": "Juan Pérez",
+    "email": "Correo Electrónico",
+    "emailPlaceholder": "juan@email.com",
+    "cardNumber": "Número de Tarjeta",
+    "expiryDate": "Fecha de Expiración",
+    "cvc": "CVC",
+    "cardFieldsNotLoaded": "Los campos de entrada de tarjeta aún no se han cargado. Verifique la clave publicable de Stripe y actualice esta página.",
+    "testCardInfo": "Use un número de tarjeta válido, fecha de expiración futura y CVC correcto. Su tarjeta puede requerir verificación 3D Secure en una ventana emergente para el pago exitoso.",
+    "pay": "Pagar",
+    "sslProtected": "Sus datos están protegidos por encriptación SSL",
+    "reviewOrder": "Revisar Pedido",
+    "quantity": "Cantidad",
+    "discountApplied": "¡Descuento del 5% aplicado!",
+    "subtotal": "Subtotal",
+    "discount": "Descuento (5%)",
+    "deliveryFee": "Tarifa de Entrega",
+    "tax": "Impuesto",
+    "total": "Total"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "burgers": [
+    {
+      "id": 1,
+      "title": "Royal Cheese Burger with extra Fries",
+      "description": "1 McChicken™, 1 Big Mac™, 1 Royal Cheeseburger, 3 medium sized French Fries",
+      "price": "23.10",
+      "image": "/src/assets/Resturantassets/burgers/1.png"
+    },
+    {
+      "id": 2,
+      "title": "The classics for 3",
+      "description": "1 McChicken™, 1 Big Mac™, 1 Royal Cheeseburger, 3 medium sized French Fries, 3 cold drinks",
+      "price": "23.10",
+      "image": "/src/assets/Resturantassets/burgers/2.png"
+    },
+    {
+      "id": 3,
+      "title": "The classics for 3",
+      "description": "1 McChicken™, 1 Big Mac™, 1 Royal Cheeseburger, 3 medium sized French Fries, 3 cold drinks",
+      "price": "23.10",
+      "image": "/src/assets/Resturantassets/burgers/3.png"
+    },
+    {
+      "id": 4,
+      "title": "The classics for 3",
+      "description": "1 McChicken™, 1 Big Mac™, 1 Royal Cheeseburger, 3 medium sized French Fries, 3 cold drinks",
+      "price": "23.10",
+      "image": "/src/assets/Resturantassets/burgers/4.png"
+    },
+    {
+      "id": 5,
+      "title": "The classics for 3",
+      "description": "1 McChicken™, 1 Big Mac™, 1 Royal Cheeseburger, 3 medium sized French Fries, 3 cold drinks",
+      "price": "23.10",
+      "image": "/src/assets/Resturantassets/burgers/5.png"
+    },
+    {
+      "id": 6,
+      "title": "The classics for 3",
+      "description": "1 McChicken™, 1 Big Mac™, 1 Royal Cheeseburger, 3 medium sized French Fries, 3 cold drinks",
+      "price": "23.10",
+      "image": "/src/assets/Resturantassets/burgers/6.png"
+    }
+  ]
+}

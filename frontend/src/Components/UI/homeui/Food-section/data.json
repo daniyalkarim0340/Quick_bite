@@ -1,0 +1,42 @@
+
+
+{
+    "categery": [
+        {
+    "id": 1,
+    "image": "12.png",
+    "title": "Burgers & Fast food",
+    "restaurantCount": "21 Restaurants"
+  },
+  {
+    "id": 2,
+    "image": "11.png",
+    "title": "Salads",
+    "restaurantCount": "32 Restaurants"
+  },
+  {
+    "id": 3,
+    "image": "9.png",
+    "title": "Pasta & Casuals",
+    "restaurantCount": "4 Restaurants"
+  },
+  {
+    "id": 4,
+    "image": "16.png",
+    "title": "Pizza",
+    "restaurantCount": "32 Restaurants"
+  },
+  {
+    "id": 5,
+    "image": "6.png",
+    "title": "Breakfast",
+    "restaurantCount": "4 Restaurants"
+  },
+  {
+    "id": 6,
+    "image": "1.png",
+    "title": "Soups",
+    "restaurantCount": "32 Restaurants"
+  }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+  "Aboutdata": [
+    {
+      "id": 1,
+      "text": "Place an Order!",
+      "image": "/src/assets/homeassets/about/1.png",
+      "para": "Place order through our website or Mobile app"
+    },
+    {
+      "id": 2,
+      "text": "Track Progress",
+      "image": "/src/assets/homeassets/about/2.png",
+      "para": "Your can track your order status with delivery time"
+    },
+    {
+      "id": 3,
+      "text": "Get your Order!",
+      "image": "/src/assets/homeassets/about/3.png",
+      "para": "Receive your order at a lighting fast speed!"
+    }
+  ]
+}

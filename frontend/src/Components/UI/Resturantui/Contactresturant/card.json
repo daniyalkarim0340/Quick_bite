@@ -1,0 +1,45 @@
+{
+  "delivery": {
+    "hours": [
+      { "day": "Monday", "time": "12:00 AM–3:00 AM, 8:00 AM–3:00 AM" },
+      { "day": "Tuesday", "time": "8:00 AM–3:00 AM" },
+      { "day": "Wednesday", "time": "8:00 AM–3:00 AM" },
+      { "day": "Thursday", "time": "8:00 AM–3:00 AM" },
+      { "day": "Friday", "time": "8:00 AM–3:00 AM" },
+      { "day": "Saturday", "time": "8:00 AM–3:00 AM" },
+      { "day": "Sunday", "time": "8:00 AM–12:00 AM" }
+    ],
+    "estimatedTime": "20 min"
+  },
+  "contact": {
+    "restaurantName": "McDonald's",
+    "location": "South London",
+    "address": "Tooley St, London Bridge, London SE1 2TF, United Kingdom",
+    "phone": "+934443-43",
+    "website": "http://mcdonalds.uk/",
+    "disclaimer": "If you have allergies or other dietary restrictions, please contact the restaurant. The restaurant will provide food-specific information upon request."
+  },
+  "operational": [
+    { "day": "Monday", "time": "8:00 AM–3:00 AM" },
+    { "day": "Tuesday", "time": "8:00 AM–3:00 AM" },
+    { "day": "Wednesday", "time": "8:00 AM–3:00 AM" },
+    { "day": "Thursday", "time": "8:00 AM–3:00 AM" },
+    { "day": "Friday", "time": "8:00 AM–3:00 AM" },
+    { "day": "Saturday", "time": "8:00 AM–3:00 AM" },
+    { "day": "Sunday", "time": "8:00 AM–3:00 AM" }
+  ]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
